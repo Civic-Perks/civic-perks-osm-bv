@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "BV",
+  "name": "Bouvet Island"
+ },
+ "at": "2026-12-06T02:59:48Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 27,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 27,
+   "bytes": 2116,
+   "south": -54.4531,
+   "north": -54.3947
+  }
+ ],
+ "bytes": 2116,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 8,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 8,
+    "bytes": 800,
+    "south": -54.4439,
+    "north": -54.3872
+   }
+  ],
+  "bytes": 800,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-bv",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 21
+}
